@@ -1,4 +1,5 @@
-<img width="1024" height="1024" alt="speedo" src="https://github.com/user-attachments/assets/d97f9d06-b59b-41b5-85dd-e695db303fed" />
+<img width="512" height="512" alt="speedo" src="https://github.com/user-attachments/assets/d97f9d06-b59b-41b5-85dd-e695db303fed" />
+
 # Tube-o-Speedo
 
 > "Speed has never killed anyone. Suddenly becoming stationary, that's what gets you."
