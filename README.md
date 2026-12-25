@@ -1,11 +1,11 @@
-<img width="256" height="256" alt="speedo" src="https://github.com/user-attachments/assets/d97f9d06-b59b-41b5-85dd-e695db303fed" />
-
 # Tube-o-Speedo
+
+A lightweight, compact browser extension for controlling YouTube playback speed from **0.1x to 16x**, docked cleanly at the top of the video player without blocking captions or seek previews.
+
+<img width="256" height="256" alt="speedo" src="https://github.com/user-attachments/assets/d97f9d06-b59b-41b5-85dd-e695db303fed" />
 
 > "Speed has never killed anyone. Suddenly becoming stationary, that's what gets you."
 > - some orangutans, probably.
-
-A lightweight, compact browser extension for controlling YouTube playback speed from **0.1x to 16x**, docked cleanly at the top of the video player without blocking captions or seek previews.
 
 ## Features
 
