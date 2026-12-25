@@ -1,0 +1,10 @@
+.speedo-toggle {
+  position: absolute;
+  bottom: -7px;
+  width: 12px;
+  height: 12px;
+}
+
+.speedo-toggle:hover svg {
+  stroke: white;
+}

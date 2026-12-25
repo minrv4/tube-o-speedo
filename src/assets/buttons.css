@@ -1,0 +1,22 @@
+.speedo-buttons {
+  display: flex;
+  align-items: center;
+  /* gap: 0.5rem; */
+  gap: 3px;
+}
+
+.speedo-buttons button {
+  font-family: monospace;
+  background: silver;
+  /* border-radius: 0.5rem; */
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: bold;
+  border: 1px solid #2e2e2e;
+  outline: none;
+  padding: 1px 4px;
+}
+
+.speedo-buttons button:hover {
+  background: #f0f0f0;
+}
