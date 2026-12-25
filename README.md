@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="speedo" src="https://github.com/user-attachments/assets/d97f9d06-b59b-41b5-85dd-e695db303fed" />
+<img width="256" height="256" alt="speedo" src="https://github.com/user-attachments/assets/d97f9d06-b59b-41b5-85dd-e695db303fed" />
 
 # Tube-o-Speedo
 
