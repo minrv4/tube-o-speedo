@@ -1,6 +1,7 @@
 # Tube-o-Speedo
 
-> "Speed has never killed anyone. Suddenly becoming stationary, that's what gets you." - some orangutans, probably.
+> "Speed has never killed anyone. Suddenly becoming stationary, that's what gets you."
+> - some orangutans, probably.
 
 A lightweight, compact browser extension for controlling YouTube playback speed from **0.1x to 16x**, docked cleanly at the top of the video player without blocking captions or seek previews.
 
